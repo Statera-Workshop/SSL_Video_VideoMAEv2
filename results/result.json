@@ -1,0 +1,17 @@
+{
+ "name": "ssl_videomae_v2",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe below random-init error",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.5493,
+ "chance": 0.6285,
+ "first10_loss": 0.98049,
+ "last10_loss": 0.83912,
+ "gpu_h": 0.023,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 15:43",
+ "notes": "VideoMAE V2 (Wang et al. 2023): VideoMAE + dual masking - the decoder reconstructs only a random 50 % of the masked tokens (paper: running-cell masking); pre-training 4000 steps x 32 clips; probe 1333 train / 640 test clips; seed 777"
+}
